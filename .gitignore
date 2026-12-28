@@ -1,0 +1,11 @@
+.gradle/
+build/
+*/build/
+.kotlin/
+local.properties
+.idea/
+.DS_Store
+*.hprof
+captures/
+iosApp/build/
+xcuserdata/
